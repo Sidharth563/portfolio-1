@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio of Sidharth Surjya Narayan Gouda - Computer Science Student specializing in AI and Generative AI">
+  <meta name="keywords" content="Sidharth Gouda, AI, Generative AI, Computer Science, NIST University, Portfolio">
+  <meta name="author" content="Sidharth Surjya Narayan Gouda">
+  <title>Sidharth Gouda | AI & Computer Science Student</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Particle Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Scanline Overlay -->
+  <div class="scanline-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">SG</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div style="display: flex; align-items: center; gap: 0.5rem;">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-main">
+        <div class="hero-text">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Sidharth Surjya Narayan Gouda</h1>
+          <p class="hero-subtitle">Computer Science Student | AI Enthusiast | Future Innovator</p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Get In Touch</a>
+            <a href="#about" class="btn btn-secondary">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-image-container">
+          <img src="profile-photo.jpeg" alt="Sidharth Surjya Narayan Gouda" class="hero-profile-photo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="fade-in">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <h3>Passionate About Technology & Innovation</h3>
+        <p>
+          I'm a Computer Science student at NIST University, Brahmapur, Odisha, with a deep passion for
+          Artificial Intelligence and Generative AI technologies. Currently pursuing my Bachelor of Technology
+          degree (2024-2028), I'm dedicated to exploring the frontiers of AI and its transformative potential.
+        </p>
+        <p>
+          My journey in technology is driven by curiosity and a commitment to continuous learning. I believe
+          in leveraging cutting-edge technologies to solve real-world problems and create meaningful impact.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="fade-in">
+    <h2 class="section-title">Education</h2>
+    <div class="education-card card">
+      <h3>NIST University</h3>
+      <p class="education-degree">Bachelor of Technology - BTech, Computer Science</p>
+      <p class="education-duration">2024 - 2028</p>
+      <p style="color: var(--color-text-secondary); margin-top: var(--spacing-sm);">
+        Brahmapur, Odisha, India
+      </p>
+    </div>
+
+    <div class="education-card card">
+      <h3>K.C. Public School</h3>
+      <p class="education-degree">Higher Secondary</p>
+      <p class="education-duration">2022 - 2024</p>
+      <p style="color: var(--color-text-secondary); margin-top: var(--spacing-sm);">
+        Brahmapur, Odisha, India
+      </p>
+    </div>
+
+    <div class="education-card card">
+      <h3>K.C. Public School</h3>
+      <p class="education-degree">Schooling</p>
+      <p class="education-duration">2017 - 2022</p>
+      <p style="color: var(--color-text-secondary); margin-top: var(--spacing-sm);">
+        Brahmapur, Odisha, India
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="fade-in">
+    <h2 class="section-title">Top Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card card">
+        <div class="skill-icon">🤖</div>
+        <h3>AI for Business</h3>
+        <p>Applying artificial intelligence solutions to solve business challenges and drive innovation</p>
+      </div>
+      <div class="skill-card card">
+        <div class="skill-icon">✨</div>
+        <h3>Generative AI</h3>
+        <p>Exploring cutting-edge generative models and their applications in creative and practical domains</p>
+      </div>
+      <div class="skill-card card">
+        <div class="skill-icon">💼</div>
+        <h3>Microsoft Copilot</h3>
+        <p>Leveraging AI-powered productivity tools to enhance workflow and development efficiency</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="fade-in">
+    <h2 class="section-title">Certifications</h2>
+    <div class="cert-card card">
+      <h3>Career Essentials in Generative AI</h3>
+      <p class="cert-issuer">Microsoft and LinkedIn</p>
+      <p style="color: var(--color-text-secondary); margin-top: var(--spacing-sm);">
+        Comprehensive certification covering the fundamentals and applications of Generative AI
+        in professional settings, including practical use cases and ethical considerations.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="fade-in">
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-content">
+      <p>
+        I'm always open to discussing new opportunities, collaborations, or just connecting
+        with fellow tech enthusiasts. Feel free to reach out!
+      </p>
+      <div class="contact-links">
+        <a href="mailto:sidharthagouda290@gmail.com" class="contact-link">
+          <span>📧</span>
+          <span>sidharthagouda290@gmail.com</span>
+        </a>
+        <a href="tel:+918144952303" class="contact-link">
+          <span>📞</span>
+          <span>+91 8144952303</span>
+        </a>
+        <a href="https://www.linkedin.com/in/sidharth-surjya-narayan-gouda-a68545331" target="_blank"
+          rel="noopener noreferrer" class="contact-link">
+          <span>💼</span>
+          <span>LinkedIn Profile</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chatbot Widget -->
+  <div class="chatbot-container" id="chatbotContainer">
+    <div class="chatbot-header" id="chatbotHeader">
+      <div class="chatbot-title">
+        <span class="chatbot-icon">🤖</span>
+        <span>AI Assistant</span>
+      </div>
+      <button class="chatbot-minimize" id="chatbotMinimize" aria-label="Minimize chat">−</button>
+    </div>
+    <div class="chatbot-messages" id="chatbotMessages">
+      <div class="chatbot-message bot-message">
+        <div class="message-avatar">🤖</div>
+        <div class="message-content">
+          Hi! I'm Sidharth's AI assistant. How can I help you today?
+        </div>
+      </div>
+    </div>
+    <div class="chatbot-input-container">
+      <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Type your message..." />
+      <button class="chatbot-send" id="chatbotSend" aria-label="Send message">
+        <span>➤</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Chatbot Toggle Button -->
+  <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat">
+    <span class="toggle-icon">💬</span>
+  </button>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Sidharth Surjya Narayan Gouda. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
